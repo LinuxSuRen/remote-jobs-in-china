@@ -31,6 +31,7 @@
 * [远程工作的光谱](https://xuanwo.io/reports/2022-21/)
 * [WorkBest](https://workbest.xyz/jobs?work_mode=remote)
 * [远程岛](http://yuanchengdao.com/)
+* [Tivrin Global & Remote Jobs](https://tivrin.com/remote) - 覆盖 28 个国家/地区市场的 500,000+ 在招岗位与 10,800+ 纯远程职位，支持薪资与签证筛选
 
 ## 推荐工具
 
